@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+  <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="512" y2="512"><stop stop-color="#c4b0ff"/><stop offset="1" stop-color="#8c6ce5"/></linearGradient>
+  <mask id="steps"><g fill="white"><g transform="rotate(55 256 256)"><g transform="translate(216 148) rotate(180)"><rect x="-36" y="-63" width="72" height="126" rx="36"/><circle cy="-93" r="27"/></g><g transform="translate(296 307) rotate(180)"><rect x="-36" y="-63" width="72" height="126" rx="36"/><circle cy="-93" r="27"/></g></g></g></mask>
+</defs>
+<rect width="512" height="512" rx="116" fill="#17161f"/>
+<rect width="512" height="512" fill="url(#g)" mask="url(#steps)"/>
+</svg>
